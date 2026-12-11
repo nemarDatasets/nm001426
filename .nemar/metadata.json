@@ -1,0 +1,129 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Francis Willett": {
+      "orcid": "0000-0002-2652-8511",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Donald Avansino": {
+      "orcid": "0000-0002-7974-0153",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Leigh Hochberg": {},
+    "Jaimie Henderson": {
+      "orcid": "0000-0002-3276-2267",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Krishna Shenoy": {
+      "orcid": "0000-0003-1534-9240",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.wh70rxwmv",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41586-021-03506-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001426",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001426",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: High-performance brain-to-text communication via handwriting",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "4.50 GB (261 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Processed intracortical electrophysiology from a BrainGate clinical trial participant (T5) with two 96-channel Utah microelectrode arrays in the hand knob area of precentral gyrus, recorded while attempting handwriting and related movements. The data are 10 ms binned threshold-crossing counts (100 Hz, 192 channels) split into 130 continuous BrainVision iEEG recordings across 11 sessions (about 17.5 hours), with trial event annotations for three tasks: sentences (95 blocks), single letters (27 blocks), and straight lines (8 blocks). The dataset supports development of brain-computer interfaces for brain-to-text communication.",
+  "methods_description": "Neural activity was recorded from two 96-channel Utah microelectrode arrays (192 electrodes) in precentral gyrus. Upstream preprocessing applied 250 Hz high-pass filtering and binned threshold-crossing extraction at 10 ms. Continuous multi-block time series were split along block boundaries and converted to BIDS-iEEG BrainVision format with trial event files for sentences, single letters, and straight-line tasks.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Handwriting",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "threshold crossings"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "brain-to-text"
+    },
+    {
+      "term": "BrainGate"
+    },
+    {
+      "term": "paralysis"
+    },
+    {
+      "term": "multiunit activity"
+    }
+  ],
+  "source_hash": "492b4903d183eb65d9753422ad0d65dfbe4dc7d44454373adb44ea11a6b0958f"
+}
