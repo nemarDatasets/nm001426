@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Francis Willett",
     "Donald Avansino",
@@ -30,7 +30,11 @@
   ],
   "ReferencesAndLinks": [
     "https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv",
-    "https://doi.org/10.1038/s41586-021-03506-2"
+    "https://doi.org/10.1038/s41586-021-03506-2",
+    "https://doi.org/10.1101/2020.07.01.183384"
   ],
-  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Participant T5 gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041), approved under an Investigational Device Exemption (IDE #G090003) by the US Food and Drug Administration, with permission granted by the Institutional Review Board of Stanford University (protocol #20804)."
+  ]
 }

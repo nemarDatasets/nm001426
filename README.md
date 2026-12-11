@@ -14,8 +14,13 @@ Upstream `Datasets/` `.mat` files store continuous multi-block `neuralActivityTi
 ## Limitations
 
 - Signals are binned 10 ms multiunit threshold-crossing counts (`100 Hz`, `units = n/a`), and 3D electrode coordinates are not provided (`x/y/z = n/a`).
-- EthicsApprovals is omitted here because open-text verbatim IRB approval wording from the primary *Nature* publication could not be verified programmatically without paywall/anti-bot bypass; dataset is held private pending public ethics text confirmation.
 
 ## At a glance
 
 - 1 participant (`sub-T5`); 11 sessions; 130 continuous BrainVision iEEG recordings; 192 channels at 100 Hz; 17.4917 h total.
+
+## Ethics & Regulatory Approval
+
+> Participant T5 gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041), approved under an Investigational Device Exemption (IDE #G090003) by the US Food and Drug Administration, with permission granted by the Institutional Review Board of Stanford University (protocol #20804).
+
+Source: Willett et al. (2021), Nature doi:10.1038/s41586-021-03506-2; bioRxiv doi:10.1101/2020.07.01.183384 (NCT00912041).
