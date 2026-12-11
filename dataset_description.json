@@ -1,0 +1,36 @@
+{
+  "Name": "Data from: High-performance brain-to-text communication via handwriting",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Francis Willett",
+    "Donald Avansino",
+    "Leigh Hochberg",
+    "Jaimie Henderson",
+    "Krishna Shenoy"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv",
+      "DOI": "10.5061/dryad.wh70rxwmv",
+      "Version": "5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv",
+    "https://doi.org/10.1038/s41586-021-03506-2"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks."
+}

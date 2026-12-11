@@ -1,0 +1,20 @@
+{
+  "TaskName": "sentences",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "BinnedThresholdCrossings": {
+      "BinSizeMs": 10,
+      "Channels": 192,
+      "Note": "10 ms (100 Hz) binned multiunit threshold crossing counts from two 96-channel Utah arrays in precentral gyrus hand knob area"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 681.8,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

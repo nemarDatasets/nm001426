@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial private BIDS-iEEG derivative conversion of all 21 Datasets neural .mat files (130 continuous blocks, 17.4917 h) from Dryad doi:10.5061/dryad.wh70rxwmv (v5).

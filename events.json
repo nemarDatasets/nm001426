@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Trial delay/go start onset relative to block start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from onset to sentence end or next trial onset",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental condition and exclusion status"
+  },
+  "go_cue_sec": {
+    "Description": "Go-cue onset relative to block recording start",
+    "Units": "s"
+  },
+  "cue_text": {
+    "Description": "Handwritten sentence prompt, single-character cue, or straight-line movement cue"
+  }
+}
