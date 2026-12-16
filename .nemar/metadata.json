@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: High-performance brain-to-text communication via handwriting",
-  "description": "A BIDS-iEEG conversion of intracortical neural recordings from a BrainGate2 clinical trial participant (T5) with two 96-channel Utah microelectrode arrays in the hand knob area of precentral gyrus. The data are 10 ms binned threshold-crossing activity (100 Hz, 192 channels) recorded while the participant attempted handwriting of sentences, single letters, and straight lines. It comprises 130 continuous recordings across 11 sessions, about 17.5 hours in total, with trial event annotations. The data support the development of brain-computer interfaces that decode handwriting into text.",
-  "methods_description": "Neural activity was recorded from two 96-channel Utah arrays in precentral gyrus (hand knob). Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned threshold crossings and spike-band power. Continuous multi-block time series were split by block into BrainVision iEEG recordings with trial cue and timing events.",
+  "description": "Intracortical recordings from BrainGate participant T5, who has two 96-channel Utah microelectrode arrays in the hand knob area of precentral gyrus. The dataset is a BIDS-iEEG conversion of 10 ms binned threshold-crossing neural activity recorded while the participant attempted handwriting, as well as single-letter and straight-line tasks, to support a handwriting brain-computer interface for text communication. It comprises 130 continuous recordings across 11 sessions (about 17.5 hours, 192 channels at 100 Hz), with trial event timings.",
+  "methods_description": "Neural activity was recorded from two 96-channel Utah arrays (192 electrodes) in precentral gyrus hand knob. Upstream processing applied 250 Hz high-pass filtering and binned threshold-crossing/spike-band power extraction at 10 ms. Continuous multi-block time series were split along contiguous block numbers and converted to BrainVision iEEG format with trial event files for sentences, single-letters, and straight-lines tasks.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -57,10 +57,15 @@
       "term": "iEEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "handwriting"
+      "term": "Handwriting",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006236"
     },
     {
       "term": "Utah array"
@@ -69,7 +74,9 @@
       "term": "threshold crossings"
     },
     {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -114,7 +121,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "211ea0740dc10cd7247700577a88d6d21ce013908362232d907c4870d40c0ff1"
+  "source_hash": "80fbf649d298e3a61eff29720df36add824861c2ef0af98b1c8be057f99e6d51"
 }
